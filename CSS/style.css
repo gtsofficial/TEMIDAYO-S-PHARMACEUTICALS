@@ -469,3 +469,13 @@ html{
         font-size: 25px;
     }
 }
+
+@media (max-width:320px){
+    .hero-image img{
+        max-width: 250px;
+        height: 200px;
+    }
+    .contact-info p{
+        font-size: 14px;
+    }
+}
