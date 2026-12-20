@@ -53,3 +53,7 @@ Through this project, I practised:
 ## Project Status
 
 Completed as a front-end learning project. Further improvements may be added as I develop my skills.
+
+## Website Preview
+
+![Temidayo's Pharmaceuticals Website](website-preview.png)
