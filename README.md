@@ -56,4 +56,4 @@ Completed as a front-end learning project. Further improvements may be added as 
 
 ## Website Preview
 
-![Temidayo's Pharmaceuticals Website](images/website-preview.png)
+![Temidayo's Pharmaceuticals Website](website-preview.png)
