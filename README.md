@@ -57,7 +57,7 @@ Completed as a front-end web development learning project. Further improvements 
 
 ## Website Preview
 
-![Temidayo's Pharmaceuticals Website](images/website-preview.png)
+![Temidayo's Pharmaceuticals Website](website-preview.png)
 
 ## Author
 
